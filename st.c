@@ -85,7 +85,7 @@ int main() {
 
     Carta baralho[QTD_CARTAS] = {
         {"California", "E01", "Los Angeles", 3980400, 1040.0, 1302.0, 50, 0, 0},
-        {"Sao Paulo", "B02", "São Paulo", 12300000, 530.0, 1521.0, 40, 0, 0},
+        {"Sao Paulo", "B02", "Sao Paulo", 12300000, 530.0, 1521.0, 40, 0, 0},
         {"Ontario", "C03", "Toronto", 2730000, 400.0, 630.0, 35, 0, 0},
         {"Madrid", "E04", "Madrid", 3266000, 230.0, 604.0, 20, 0, 0}
     };
